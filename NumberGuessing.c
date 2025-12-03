@@ -8,10 +8,10 @@ int main() {
     int attempts = 0;
     const int MAX = 100;
     const int MIN = 1;
-    int playAgain = 1;
+    char playAgain = 'y';
 
 
-    while (playAgain)
+    while (playAgain == 'y' || playAgain == 'Y')
     {
     srand(time(0));
 
@@ -40,20 +40,9 @@ int main() {
 
     }
     
-    printf("\nWanna play again?\nPress 1\n");
-    playAgain == 0;
-    
-    int retry;
-    scanf("%d", &retry);
-    printf("\n");
-
-    if (retry == 1)
-    {
-        playAgain = 1;
-    } else{
-        playAgain = 0;
-    }
-    system("cls");
+    printf("\nPlay Again? (y/n): ");
+    playAgain = getch();
+    printf("\n\n");
 }
     return 0;
 
